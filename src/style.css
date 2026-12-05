@@ -1,0 +1,154 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', 'Malgun Gothic', sans-serif;
+  color: #1f2328;
+  background: #f6f8fa;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  padding: 48px 16px;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 24px;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+input[type='text'] {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+}
+
+input[type='text']:focus {
+  outline: 2px solid #0969da;
+  border-color: transparent;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+form button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #1f883d;
+  color: #fff;
+  font-weight: 600;
+}
+
+form button:hover {
+  background: #1a7f37;
+}
+
+.filters {
+  display: flex;
+  gap: 4px;
+  margin: 16px 0 8px;
+}
+
+.filters button {
+  padding: 4px 12px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: none;
+  color: #59636e;
+}
+
+.filters button.active {
+  border-color: #d0d7de;
+  color: #1f2328;
+  font-weight: 600;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 4px;
+  border-bottom: 1px solid #eaeef2;
+}
+
+li span {
+  flex: 1;
+  word-break: break-word;
+}
+
+li.done span {
+  text-decoration: line-through;
+  color: #8c959f;
+}
+
+li.empty {
+  justify-content: center;
+  color: #8c959f;
+  border-bottom: none;
+  padding: 24px 0;
+}
+
+input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: #1f883d;
+}
+
+.remove {
+  border: none;
+  background: none;
+  color: #8c959f;
+  font-size: 20px;
+  line-height: 1;
+  padding: 0 4px;
+}
+
+.remove:hover {
+  color: #cf222e;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #59636e;
+}
+
+footer button {
+  border: none;
+  background: none;
+  color: #59636e;
+  padding: 0;
+}
+
+footer button:hover {
+  color: #cf222e;
+  text-decoration: underline;
+}
